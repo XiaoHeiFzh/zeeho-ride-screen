@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用名**不含** CarPlay：它既是 Apple 的商标，用「CarPlay」作产品名会构成
+         商标性使用（且容易被误认为官方产品）。兼容关系写在 README 里，
+         那属于描述性引用。详见仓库根目录 DISCLAIMER.md 与 README「非官方声明」。 -->
+    <string name="app_name">骑行屏</string>
+    <string name="accessibility_description">镜像模式：把车机触摸手势注入手机屏幕，不读取屏幕内容</string>
+    <string name="zeeho_carlife_automation_description">仅在骑行屏主动连接后的 90 秒内，操作荣耀车联的无线连接页面</string>
+</resources>

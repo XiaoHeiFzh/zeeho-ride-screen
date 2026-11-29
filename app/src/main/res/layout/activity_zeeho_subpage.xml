@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/zeeho_subpage_scroll"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/zeeho_bg" android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls" android:scrollbars="none">
+    <LinearLayout android:id="@+id/zeeho_subpage_content"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="22dp" android:paddingEnd="22dp"
+        android:paddingTop="18dp" android:paddingBottom="38dp" />
+</ScrollView>

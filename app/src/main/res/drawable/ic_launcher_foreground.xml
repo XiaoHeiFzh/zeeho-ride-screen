@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neutral phone-to-instrument mark within the adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M29,31 L39,31 Q43,31 43,35 L43,73 Q43,77 39,77 L29,77 Q25,77 25,73 L25,35 Q25,31 29,31 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6FFF9"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M31,70 L37,70"
+        android:strokeColor="#E6FFF9"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M49,54 L61,54 M57,49 L62,54 L57,59"
+        android:fillColor="#00000000"
+        android:strokeColor="#62D6C3"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M70,39 L81,39 Q85,39 85,43 L85,65 Q85,69 81,69 L70,69 Q66,69 66,65 L66,43 Q66,39 70,39 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6FFF9"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M72,62 L79,62"
+        android:strokeColor="#62D6C3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+</vector>

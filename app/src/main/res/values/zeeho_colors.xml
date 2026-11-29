@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zeeho_bg">#F5F5F7</color>
+    <color name="zeeho_surface">#FFFFFF</color>
+    <color name="zeeho_text">#17191C</color>
+    <color name="zeeho_muted">#69717B</color>
+    <color name="zeeho_border">#E4E7EB</color>
+    <color name="zeeho_accent">#236AD0</color>
+    <color name="zeeho_accent_text">#FFFFFF</color>
+    <color name="zeeho_soft">#E8F0FC</color>
+    <color name="zeeho_state_border">#E4E7EB</color>
+    <color name="zeeho_preview">#101217</color>
+    <color name="zeeho_preview_text">#FFFFFF</color>
+    <color name="zeeho_alert">#BA5146</color>
+    <color name="zeeho_button_ripple">#33FFFFFF</color>
+    <color name="zeeho_touch_ripple">#18000000</color>
+</resources>

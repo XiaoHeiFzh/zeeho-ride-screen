@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/zeeho_sheet"
+    android:paddingStart="24dp" android:paddingEnd="24dp"
+    android:paddingTop="14dp" android:paddingBottom="28dp">
+    <View android:layout_width="36dp" android:layout_height="4dp"
+        android:layout_gravity="center_horizontal" android:background="@color/zeeho_border" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="22dp" android:text="结束本次连接？"
+        android:fontFamily="sans-serif-medium" android:textSize="21sp"
+        android:textColor="@color/zeeho_text" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:text="仪表将断开，手机停止接收车联画面。CarLife+ 应用仍由你自行关闭。"
+        android:lineSpacingExtra="3dp" android:textSize="14sp"
+        android:textColor="@color/zeeho_muted" />
+    <TextView android:id="@+id/zeeho_end_confirm"
+        android:layout_width="match_parent" android:layout_height="54dp"
+        android:layout_marginTop="26dp" android:gravity="center"
+        android:background="@drawable/zeeho_primary_button" android:text="结束连接"
+        android:fontFamily="sans-serif-medium" android:textSize="15sp"
+        android:textColor="@color/zeeho_accent_text"
+        android:clickable="true" android:focusable="true" />
+    <TextView android:id="@+id/zeeho_end_cancel"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginTop="10dp" android:gravity="center"
+        android:background="@drawable/zeeho_secondary_button" android:text="继续使用"
+        android:fontFamily="sans-serif-medium" android:textSize="15sp"
+        android:textColor="@color/zeeho_text"
+        android:clickable="true" android:focusable="true" />
+</LinearLayout>
