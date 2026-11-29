@@ -4,12 +4,12 @@ CarPToCarL — Third-Party Notices
 This file lists the third-party components distributed inside the application
 binary (APK), together with their copyright notices and licenses.
 
-The upstream CarPToCarL source is under the MIT License (see LICENSE). This
-adaptation includes AGPL-3.0 code, as noted below. Distribution of the combined
-Android application is subject to the AGPL-3.0 terms, including provision of
-corresponding source. The original MIT-licensed portions retain their MIT
-license; the root LICENSE alone does not cover the whole APK. Each third-party
-component also remains under its respective license.
+The combined Ride Screen Android application is distributed under the GNU
+AGPL-3.0 (see LICENSE), including the obligation to provide corresponding
+source. Original CarPToCarL portions retain their MIT license (see
+LICENSES/MIT-CarPToCarL.txt). This adaptation includes code derived from
+CarWithin, as noted below. Each third-party component also remains under its
+respective license.
 
 --------------------------------------------------------------------------------
 Honor WIN RT to ZEEHO AE5i Pro adaptation (AGPL-3.0)
@@ -123,8 +123,8 @@ Honor WIN RT to ZEEHO AE5i Pro adaptation (AGPL-3.0)
 --------------------------------------------------------------------------------
 6. No third-party protocol rights are granted
 --------------------------------------------------------------------------------
-  The MIT license under which this project's own code is released covers only
-  the author's copyright in that code. It does not grant — and cannot grant —
+  The source licenses cover only their respective authors' copyright. They do
+  not grant — and cannot grant —
   any right under third-party patents, protocol specifications, certification
   programs (such as Apple's MFi program), or trade secrets. Anyone who uses,
   distributes or commercially exploits this software is responsible for

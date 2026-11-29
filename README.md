@@ -25,6 +25,6 @@ Windows 可使用 `gradlew.bat`。调试 APK 位于 `app/build/outputs/apk/debug
 
 ## 许可和来源
 
-原项目的 MIT 授权部分保留 [MIT License](LICENSE)。骑行屏包含按 [AGPL-3.0](LICENSES/AGPL-3.0-CarWithin.txt) 授权的 CarWithin 改编代码；分发组合应用时应遵守 AGPL-3.0 条件并提供对应源码。各部分的来源和第三方版权声明见 [NOTICE](NOTICE)，使用风险见 [DISCLAIMER.md](DISCLAIMER.md)。根目录的 MIT 许可证不代表整个 APK 仅受 MIT 约束。
+组合应用按 [AGPL-3.0](LICENSE) 的条件分发，并提供对应源码。原 CarPToCarL 部分保留其 [MIT License](LICENSES/MIT-CarPToCarL.txt)；CarWithin 改编代码的来源和许可见 [NOTICE](NOTICE) 及 [原许可证副本](LICENSES/AGPL-3.0-CarWithin.txt)。使用风险见 [DISCLAIMER.md](DISCLAIMER.md)。
 
 欢迎提交可复现的问题和改进。请勿在 issue、日志或提交中包含设备密钥、密码、完整抓包和个人信息。

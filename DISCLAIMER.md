@@ -91,9 +91,8 @@ Android 13 及更早机型该功能不可用。
 
 ## 许可证
 
-原 CarPToCarL 的 MIT 授权部分保留 [MIT License](LICENSE)；骑行屏包含的 CarWithin
-改编代码遵守 [AGPL-3.0](LICENSES/AGPL-3.0-CarWithin.txt)。分发组合应用时需遵守
-AGPL-3.0 条件并提供对应源码，详见 [NOTICE](NOTICE)。
+组合应用按 [AGPL-3.0](LICENSE) 条件分发并提供对应源码。原 CarPToCarL 部分保留
+[MIT License](LICENSES/MIT-CarPToCarL.txt)；CarWithin 改编代码的来源详见 [NOTICE](NOTICE)。
 
 ---
 
